@@ -18,6 +18,21 @@
      "pts": 23
     },
     {
+     "dg": 20,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
+     "g": 6,
+     "gc": 12,
+     "gf": 32,
+     "id": "2274952",
+     "nombre": "E.D. Moratalaz C",
+     "nuestro": false,
+     "p": 1,
+     "pj": 10,
+     "pos": 2,
+     "pts": 21
+    },
+    {
      "dg": 15,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012219483_navbarApp.png",
@@ -29,23 +44,8 @@
      "nuestro": false,
      "p": 2,
      "pj": 10,
-     "pos": 2,
-     "pts": 20
-    },
-    {
-     "dg": 17,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
-     "g": 5,
-     "gc": 12,
-     "gf": 29,
-     "id": "2274952",
-     "nombre": "E.D. Moratalaz C",
-     "nuestro": false,
-     "p": 1,
-     "pj": 9,
      "pos": 3,
-     "pts": 18
+     "pts": 20
     },
     {
      "dg": 8,
@@ -63,17 +63,17 @@
      "pts": 17
     },
     {
-     "dg": 8,
+     "dg": 5,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
      "g": 5,
-     "gc": 15,
+     "gc": 18,
      "gf": 23,
      "id": "1764",
      "nombre": "E.D.M. San Blas B",
      "nuestro": false,
-     "p": 3,
-     "pj": 9,
+     "p": 4,
+     "pj": 10,
      "pos": 5,
      "pts": 16
     },

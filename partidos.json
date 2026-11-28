@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28 18:23",
+  "generado": "2026-11-28 22:43",
   "desde": "2026-11-28",
   "hasta": "2026-11-29",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 29/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *16:00h* - Preferente Cadete Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(9º)* *_Ciudad de los Ángeles A_* - *(4º)* Arganda A",
@@ -1699,6 +1699,21 @@
         },
         {
           "pos": 2,
+          "id": "2274952",
+          "nombre": "E.D. Moratalaz C",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
+          "pj": 10,
+          "g": 6,
+          "e": 3,
+          "p": 1,
+          "gf": 32,
+          "gc": 12,
+          "dg": 20,
+          "pts": 21
+        },
+        {
+          "pos": 3,
           "id": "2785",
           "nombre": "Udmelidaolimpia - Madrid City Vallecas A",
           "nuestro": false,
@@ -1711,21 +1726,6 @@
           "gc": 11,
           "dg": 15,
           "pts": 20
-        },
-        {
-          "pos": 3,
-          "id": "2274952",
-          "nombre": "E.D. Moratalaz C",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
-          "pj": 9,
-          "g": 5,
-          "e": 3,
-          "p": 1,
-          "gf": 29,
-          "gc": 12,
-          "dg": 17,
-          "pts": 18
         },
         {
           "pos": 4,
@@ -1748,13 +1748,13 @@
           "nombre": "E.D.M. San Blas B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
-          "pj": 9,
+          "pj": 10,
           "g": 5,
           "e": 1,
-          "p": 3,
+          "p": 4,
           "gf": 23,
-          "gc": 15,
-          "dg": 8,
+          "gc": 18,
+          "dg": 5,
           "pts": 16
         },
         {
