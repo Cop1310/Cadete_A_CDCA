@@ -78,6 +78,21 @@
      "pts": 16
     },
     {
+     "dg": -2,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
+     "g": 5,
+     "gc": 19,
+     "gf": 17,
+     "id": "526134",
+     "nombre": "Esc. Mun. Fut. Villarejo A",
+     "nuestro": false,
+     "p": 4,
+     "pj": 10,
+     "pos": 6,
+     "pts": 16
+    },
+    {
      "dg": 3,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000659_4390_Parque_Sureste2.jpg",
@@ -89,23 +104,8 @@
      "nuestro": false,
      "p": 2,
      "pj": 9,
-     "pos": 6,
-     "pts": 15
-    },
-    {
-     "dg": -3,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
-     "g": 4,
-     "gc": 18,
-     "gf": 15,
-     "id": "526134",
-     "nombre": "Esc. Mun. Fut. Villarejo A",
-     "nuestro": false,
-     "p": 4,
-     "pj": 9,
      "pos": 7,
-     "pts": 13
+     "pts": 15
     },
     {
      "dg": 4,
@@ -123,6 +123,21 @@
      "pts": 13
     },
     {
+     "dg": 5,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
+     "g": 3,
+     "gc": 21,
+     "gf": 26,
+     "id": "877423",
+     "nombre": "Sport Villa de Vallecas A",
+     "nuestro": false,
+     "p": 4,
+     "pj": 10,
+     "pos": 9,
+     "pts": 12
+    },
+    {
      "dg": -3,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
@@ -134,23 +149,8 @@
      "nuestro": true,
      "p": 3,
      "pj": 9,
-     "pos": 9,
-     "pts": 12
-    },
-    {
-     "dg": 5,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
-     "g": 3,
-     "gc": 21,
-     "gf": 26,
-     "id": "877423",
-     "nombre": "Sport Villa de Vallecas A",
-     "nuestro": false,
-     "p": 4,
-     "pj": 9,
      "pos": 10,
-     "pts": 11
+     "pts": 12
     },
     {
      "dg": -7,
@@ -183,17 +183,17 @@
      "pts": 9
     },
     {
-     "dg": -10,
+     "dg": -11,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000039452_Nuevo_Baztan.jpg",
      "g": 3,
-     "gc": 27,
-     "gf": 17,
+     "gc": 29,
+     "gf": 18,
      "id": "1964",
      "nombre": "Nuevo Baztan A",
      "nuestro": false,
-     "p": 6,
-     "pj": 9,
+     "p": 7,
+     "pj": 10,
      "pos": 13,
      "pts": 9
     },
@@ -214,7 +214,7 @@
     },
     {
      "dg": -9,
-     "e": 2,
+     "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011098262_Logo_Premium_C.D.Coslada___COLOR_2.0.jpg",
      "g": 1,
      "gc": 23,
@@ -223,9 +223,9 @@
      "nombre": "Coslada B",
      "nuestro": false,
      "p": 6,
-     "pj": 9,
+     "pj": 10,
      "pos": 15,
-     "pts": 5
+     "pts": 6
     },
     {
      "dg": -25,
@@ -243,7 +243,7 @@
      "pts": 4
     }
    ],
-   "jornada": 9,
+   "jornada": 10,
    "titulo": "Preferente Cadete Grupo 5"
   }
  },
