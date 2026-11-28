@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28 15:07",
+  "generado": "2026-11-28 18:23",
   "desde": "2026-11-28",
   "hasta": "2026-11-29",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 29/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *16:00h* - Preferente Cadete Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(9º)* *_Ciudad de los Ángeles A_* - *(4º)* Arganda A",
@@ -1688,13 +1688,13 @@
           "nombre": "Rivas Futbol Club C",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000098133_escudo-rivas-fc.png",
-          "pj": 9,
+          "pj": 10,
           "g": 7,
           "e": 2,
-          "p": 0,
-          "gf": 27,
-          "gc": 10,
-          "dg": 17,
+          "p": 1,
+          "gf": 29,
+          "gc": 13,
+          "dg": 16,
           "pts": 23
         },
         {
@@ -1703,13 +1703,13 @@
           "nombre": "Udmelidaolimpia - Madrid City Vallecas A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012219483_navbarApp.png",
-          "pj": 9,
+          "pj": 10,
           "g": 6,
           "e": 2,
-          "p": 1,
-          "gf": 25,
-          "gc": 9,
-          "dg": 16,
+          "p": 2,
+          "gf": 26,
+          "gc": 11,
+          "dg": 15,
           "pts": 20
         },
         {
@@ -1789,6 +1789,21 @@
         },
         {
           "pos": 8,
+          "id": "1689",
+          "nombre": "Adepo Palomeras A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
+          "pj": 10,
+          "g": 4,
+          "e": 1,
+          "p": 5,
+          "gf": 20,
+          "gc": 26,
+          "dg": -6,
+          "pts": 13
+        },
+        {
+          "pos": 9,
           "id": "761461",
           "nombre": "Fundacion Rayo Vallecano C",
           "nuestro": false,
@@ -1803,7 +1818,7 @@
           "pts": 13
         },
         {
-          "pos": 9,
+          "pos": 10,
           "id": "877423",
           "nombre": "Sport Villa de Vallecas A",
           "nuestro": false,
@@ -1818,7 +1833,7 @@
           "pts": 12
         },
         {
-          "pos": 10,
+          "pos": 11,
           "id": "8961562",
           "nombre": "Ciudad de los Ángeles A",
           "nuestro": true,
@@ -1833,22 +1848,22 @@
           "pts": 12
         },
         {
-          "pos": 11,
-          "id": "1689",
-          "nombre": "Adepo Palomeras A",
+          "pos": 12,
+          "id": "10652335",
+          "nombre": "Racing de Villaverde B",
           "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
-          "pj": 9,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
+          "pj": 10,
           "g": 3,
           "e": 1,
-          "p": 5,
-          "gf": 18,
-          "gc": 25,
-          "dg": -7,
+          "p": 6,
+          "gf": 14,
+          "gc": 27,
+          "dg": -13,
           "pts": 10
         },
         {
-          "pos": 12,
+          "pos": 13,
           "id": "24235806",
           "nombre": "Union Deportiva Arganzuela B",
           "nuestro": false,
@@ -1863,7 +1878,7 @@
           "pts": 9
         },
         {
-          "pos": 13,
+          "pos": 14,
           "id": "1964",
           "nombre": "Nuevo Baztan A",
           "nuestro": false,
@@ -1876,21 +1891,6 @@
           "gc": 29,
           "dg": -11,
           "pts": 9
-        },
-        {
-          "pos": 14,
-          "id": "10652335",
-          "nombre": "Racing de Villaverde B",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
-          "pj": 9,
-          "g": 2,
-          "e": 1,
-          "p": 6,
-          "gf": 11,
-          "gc": 25,
-          "dg": -14,
-          "pts": 7
         },
         {
           "pos": 15,
