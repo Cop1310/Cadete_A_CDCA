@@ -65,6 +65,21 @@
     {
      "dg": 5,
      "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
+     "g": 5,
+     "gc": 20,
+     "gf": 25,
+     "id": "761461",
+     "nombre": "Fundacion Rayo Vallecano C",
+     "nuestro": false,
+     "p": 4,
+     "pj": 10,
+     "pos": 5,
+     "pts": 16
+    },
+    {
+     "dg": 5,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
      "g": 5,
      "gc": 18,
@@ -74,7 +89,7 @@
      "nuestro": false,
      "p": 4,
      "pj": 10,
-     "pos": 5,
+     "pos": 6,
      "pts": 16
     },
     {
@@ -89,22 +104,22 @@
      "nuestro": false,
      "p": 4,
      "pj": 10,
-     "pos": 6,
+     "pos": 7,
      "pts": 16
     },
     {
-     "dg": 3,
+     "dg": 2,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000659_4390_Parque_Sureste2.jpg",
      "g": 4,
-     "gc": 16,
-     "gf": 19,
+     "gc": 20,
+     "gf": 22,
      "id": "2806",
      "nombre": "Parque Sureste A",
      "nuestro": false,
-     "p": 2,
-     "pj": 9,
-     "pos": 7,
+     "p": 3,
+     "pj": 10,
+     "pos": 8,
      "pts": 15
     },
     {
@@ -119,21 +134,6 @@
      "nuestro": false,
      "p": 5,
      "pj": 10,
-     "pos": 8,
-     "pts": 13
-    },
-    {
-     "dg": 4,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
-     "g": 4,
-     "gc": 17,
-     "gf": 21,
-     "id": "761461",
-     "nombre": "Fundacion Rayo Vallecano C",
-     "nuestro": false,
-     "p": 4,
-     "pj": 9,
      "pos": 9,
      "pts": 13
     },
@@ -168,6 +168,21 @@
      "pts": 12
     },
     {
+     "dg": -5,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014268810_arganzuela.png",
+     "g": 3,
+     "gc": 20,
+     "gf": 15,
+     "id": "24235806",
+     "nombre": "Union Deportiva Arganzuela B",
+     "nuestro": false,
+     "p": 4,
+     "pj": 10,
+     "pos": 12,
+     "pts": 12
+    },
+    {
      "dg": -13,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
@@ -179,23 +194,8 @@
      "nuestro": false,
      "p": 6,
      "pj": 10,
-     "pos": 12,
-     "pts": 10
-    },
-    {
-     "dg": -7,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014268810_arganzuela.png",
-     "g": 2,
-     "gc": 20,
-     "gf": 13,
-     "id": "24235806",
-     "nombre": "Union Deportiva Arganzuela B",
-     "nuestro": false,
-     "p": 4,
-     "pj": 9,
      "pos": 13,
-     "pts": 9
+     "pts": 10
     },
     {
      "dg": -11,
@@ -228,17 +228,17 @@
      "pts": 6
     },
     {
-     "dg": -25,
+     "dg": -27,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
      "g": 1,
-     "gc": 36,
+     "gc": 38,
      "gf": 11,
      "id": "301080",
      "nombre": "Union Deportiva la Poveda A",
      "nuestro": false,
-     "p": 7,
-     "pj": 9,
+     "p": 8,
+     "pj": 10,
      "pos": 16,
      "pts": 4
     }

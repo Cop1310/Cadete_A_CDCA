@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29 03:42",
+  "generado": "2026-11-29 15:09",
   "desde": "2026-11-28",
   "hasta": "2026-11-29",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 29/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *16:00h* - Preferente Cadete Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(9º)* *_Ciudad de los Ángeles A_* - *(4º)* Arganda A",
@@ -1744,6 +1744,21 @@
         },
         {
           "pos": 5,
+          "id": "761461",
+          "nombre": "Fundacion Rayo Vallecano C",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
+          "pj": 10,
+          "g": 5,
+          "e": 1,
+          "p": 4,
+          "gf": 25,
+          "gc": 20,
+          "dg": 5,
+          "pts": 16
+        },
+        {
+          "pos": 6,
           "id": "1764",
           "nombre": "E.D.M. San Blas B",
           "nuestro": false,
@@ -1758,7 +1773,7 @@
           "pts": 16
         },
         {
-          "pos": 6,
+          "pos": 7,
           "id": "526134",
           "nombre": "Esc. Mun. Fut. Villarejo A",
           "nuestro": false,
@@ -1773,22 +1788,22 @@
           "pts": 16
         },
         {
-          "pos": 7,
+          "pos": 8,
           "id": "2806",
           "nombre": "Parque Sureste A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000659_4390_Parque_Sureste2.jpg",
-          "pj": 9,
+          "pj": 10,
           "g": 4,
           "e": 3,
-          "p": 2,
-          "gf": 19,
-          "gc": 16,
-          "dg": 3,
+          "p": 3,
+          "gf": 22,
+          "gc": 20,
+          "dg": 2,
           "pts": 15
         },
         {
-          "pos": 8,
+          "pos": 9,
           "id": "1689",
           "nombre": "Adepo Palomeras A",
           "nuestro": false,
@@ -1800,21 +1815,6 @@
           "gf": 20,
           "gc": 26,
           "dg": -6,
-          "pts": 13
-        },
-        {
-          "pos": 9,
-          "id": "761461",
-          "nombre": "Fundacion Rayo Vallecano C",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
-          "pj": 9,
-          "g": 4,
-          "e": 1,
-          "p": 4,
-          "gf": 21,
-          "gc": 17,
-          "dg": 4,
           "pts": 13
         },
         {
@@ -1849,6 +1849,21 @@
         },
         {
           "pos": 12,
+          "id": "24235806",
+          "nombre": "Union Deportiva Arganzuela B",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014268810_arganzuela.png",
+          "pj": 10,
+          "g": 3,
+          "e": 3,
+          "p": 4,
+          "gf": 15,
+          "gc": 20,
+          "dg": -5,
+          "pts": 12
+        },
+        {
+          "pos": 13,
           "id": "10652335",
           "nombre": "Racing de Villaverde B",
           "nuestro": false,
@@ -1861,21 +1876,6 @@
           "gc": 27,
           "dg": -13,
           "pts": 10
-        },
-        {
-          "pos": 13,
-          "id": "24235806",
-          "nombre": "Union Deportiva Arganzuela B",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014268810_arganzuela.png",
-          "pj": 9,
-          "g": 2,
-          "e": 3,
-          "p": 4,
-          "gf": 13,
-          "gc": 20,
-          "dg": -7,
-          "pts": 9
         },
         {
           "pos": 14,
@@ -1913,13 +1913,13 @@
           "nombre": "Union Deportiva la Poveda A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
-          "pj": 9,
+          "pj": 10,
           "g": 1,
           "e": 1,
-          "p": 7,
+          "p": 8,
           "gf": 11,
-          "gc": 36,
-          "dg": -25,
+          "gc": 38,
+          "dg": -27,
           "pts": 4
         }
       ],
