@@ -1215,6 +1215,48 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010849385_arganda66px.jpg",
    "fecha": "2026-11-29",
+   "goles": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "NICOLAS SANCHEZ DOMINGUEZ",
+     "lado": "local",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "DIEGO CÓRDOBA JIMÉNEZ",
+     "lado": "local",
+     "minuto": 24,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ALONSO GONZALEZ LEDESMA",
+     "lado": "local",
+     "minuto": 43,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D. ARGANDA C.F. 'A'",
+     "jugador": "DIEGO BARROSO ALEGRE",
+     "lado": "visitante",
+     "minuto": 33,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D. ARGANDA C.F. 'A'",
+     "jugador": "MARCOS TORRES ROMERA",
+     "lado": "visitante",
+     "minuto": 65,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Cadete Grupo 5",
    "hora": "16:00",
    "jornada": 10,
@@ -1229,6 +1271,57 @@
    "resultado": [
     3,
     2
+   ],
+   "tarjetas": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "GUILLERMO GARCIA LOPEZ",
+     "lado": "local",
+     "minuto": 28,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ALVARO MARQUEZ MONTERO",
+     "lado": "local",
+     "minuto": 50,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "NICOLAS SANCHEZ DOMINGUEZ",
+     "lado": "local",
+     "minuto": 59,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ALONSO GONZALEZ LEDESMA",
+     "lado": "local",
+     "minuto": 66,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ASIER RUBIO ALBURQUERQUE",
+     "lado": "local",
+     "minuto": 81,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "A.D. ARGANDA C.F. 'A'",
+     "jugador": "ANDRES SABYN SBIRCI",
+     "lado": "visitante",
+     "minuto": 75,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "A.D. ARGANDA C.F. 'A'",
+     "jugador": "ADRIAN FERNANDEZ ABAD",
+     "lado": "visitante",
+     "minuto": 79,
+     "tipo": "amarilla"
+    }
    ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas",
    "visitante": [
