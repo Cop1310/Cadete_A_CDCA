@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30 00:17",
+  "generado": "2026-11-30 04:05",
   "desde": "2026-12-05",
   "hasta": "2026-12-06",
   "texto": "",
@@ -201,7 +201,7 @@
     },
     {
       "sabado": "2026-12-12",
-      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Preferente Cadete Grupo 5\n📌 _Jornada 11_\n📍 Campo: Ciudad Dptva. Fund. Rayo Vallecano 2\n⚽ Sport Villa de Vallecas A - *_Ciudad de los Ángeles A_*",
+      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Preferente Cadete Grupo 5\n📌 _Jornada 11_\n📍 Campo: Ciudad Dptva. Fund. Rayo Vallecano 2\n⚽ *(11º)* Sport Villa de Vallecas A - *(9º)* *_Ciudad de los Ángeles A_*",
       "resultados": ""
     },
     {
@@ -1189,95 +1189,95 @@
           ],
           "goles": [
             {
-              "minuto": 23,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "NICOLAS SANCHEZ DOMINGUEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "lado": "local",
+              "minuto": 23,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 24,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "DIEGO CÓRDOBA JIMÉNEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "lado": "local",
+              "minuto": 24,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 43,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "ALONSO GONZALEZ LEDESMA",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "lado": "local",
+              "minuto": 43,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 33,
+              "equipo": "A.D. ARGANDA C.F. 'A'",
               "jugador": "DIEGO BARROSO ALEGRE",
-              "equipo": "A.D. ARGANDA C.F. 'A'",
+              "lado": "visitante",
+              "minuto": 33,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 65,
-              "jugador": "MARCOS TORRES ROMERA",
               "equipo": "A.D. ARGANDA C.F. 'A'",
+              "jugador": "MARCOS TORRES ROMERA",
+              "lado": "visitante",
+              "minuto": 65,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 28,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "GUILLERMO GARCIA LOPEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 28,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 50,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "ALVARO MARQUEZ MONTERO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 50,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 59,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "NICOLAS SANCHEZ DOMINGUEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 59,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 66,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "ALONSO GONZALEZ LEDESMA",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 66,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 81,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "ASIER RUBIO ALBURQUERQUE",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 81,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 75,
+              "equipo": "A.D. ARGANDA C.F. 'A'",
               "jugador": "ANDRES SABYN SBIRCI",
-              "equipo": "A.D. ARGANDA C.F. 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "lado": "visitante",
+              "minuto": 75,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 79,
-              "jugador": "ADRIAN FERNANDEZ ABAD",
               "equipo": "A.D. ARGANDA C.F. 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "jugador": "ADRIAN FERNANDEZ ABAD",
+              "lado": "visitante",
+              "minuto": 79,
+              "tipo": "amarilla"
             }
           ]
         }

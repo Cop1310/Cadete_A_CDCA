@@ -254,9 +254,9 @@
   "hechas": {},
   "proximas": {
    "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas": {
-    "actual": 10,
+    "actual": 11,
     "cursor": null,
-    "fecha": "2026-11-29",
+    "fecha": "2026-11-30",
     "total": 30
    }
   },
@@ -1342,7 +1342,10 @@
     "877423",
     "C.D. SPORT VILLA DE VALLECAS 'A'"
    ],
-   "pos": null,
+   "pos": [
+    11,
+    9
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas",
    "visitante": [
