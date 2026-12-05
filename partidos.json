@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-04 23:04",
+  "generado": "2026-12-05 15:15",
   "desde": "2026-12-05",
   "hasta": "2026-12-06",
   "texto": "",
-  "resultados_desde": "2026-11-28",
-  "resultados_hasta": "2026-11-29",
-  "resultados": "━━━━━━━━━━━━━━━━\n📅 *DOMINGO 29/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *16:00h* - Preferente Cadete Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🟢 *_Ciudad de los Ángeles A_* — *3*\n⚽ 23' NICOLAS SANCHEZ DOMINGUEZ\n⚽ 24' DIEGO CÓRDOBA JIMÉNEZ\n⚽ 43' ALONSO GONZALEZ LEDESMA\n🟨 28' GUILLERMO GARCIA LOPEZ\n🟨 50' ALVARO MARQUEZ MONTERO\n🟨 59' NICOLAS SANCHEZ DOMINGUEZ\n🟨 66' ALONSO GONZALEZ LEDESMA\n🟨 81' ASIER RUBIO ALBURQUERQUE\n🔴 *_Arganda A_* — *2*\n⚽ 33' DIEGO BARROSO ALEGRE\n⚽ 65' MARCOS TORRES ROMERA\n🟨 75' ANDRES SABYN SBIRCI\n🟨 79' ADRIAN FERNANDEZ ABAD",
+  "resultados_desde": "2026-12-05",
+  "resultados_hasta": "2026-12-06",
+  "resultados": "",
   "sin_partido": [
     "Preferente Cadete Grupo 5"
   ],
@@ -201,7 +201,7 @@
     },
     {
       "sabado": "2026-12-12",
-      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *20:00h* - Preferente Cadete Grupo 5\n📌 _Jornada 11_\n📍 Campo: IDB. Camino de la Suerte - Antiguo Mar Abierto\n⚽ *(11º)* Sport Villa de Vallecas A - *(9º)* *_Ciudad de los Ángeles A_*",
+      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 13/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *20:00h* - Preferente Cadete Grupo 5\n📌 _Jornada 11_\n📍 Campo: IDB. Camino de la Suerte - Antiguo Mar Abierto\n⚽ *(11º)* Sport Villa de Vallecas A - *(9º)* *_Ciudad de los Ángeles A_*",
       "resultados": ""
     },
     {
@@ -1509,7 +1509,7 @@
       "sabado": "2026-12-12",
       "partidos": [
         {
-          "fecha": "2026-12-12",
+          "fecha": "2026-12-13",
           "grupo": "Preferente Cadete Grupo 5",
           "jornada": 11,
           "local": "Sport Villa de Vallecas A",
