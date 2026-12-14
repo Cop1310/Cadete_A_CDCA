@@ -108,17 +108,17 @@
      "pts": 16
     },
     {
-     "dg": -2,
+     "dg": -3,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
      "g": 5,
-     "gc": 19,
+     "gc": 20,
      "gf": 17,
      "id": "526134",
      "nombre": "Esc. Mun. Fut. Villarejo A",
      "nuestro": false,
-     "p": 4,
-     "pj": 10,
+     "p": 5,
+     "pj": 11,
      "pos": 8,
      "pts": 16
     },
@@ -228,19 +228,19 @@
      "pts": 7
     },
     {
-     "dg": -27,
+     "dg": -26,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
-     "g": 1,
+     "g": 2,
      "gc": 38,
-     "gf": 11,
+     "gf": 12,
      "id": "301080",
      "nombre": "Union Deportiva la Poveda A",
      "nuestro": false,
      "p": 8,
-     "pj": 10,
+     "pj": 11,
      "pos": 16,
-     "pts": 4
+     "pts": 7
     }
    ],
    "jornada": 11,
@@ -254,9 +254,9 @@
   "hechas": {},
   "proximas": {
    "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas": {
-    "actual": 11,
+    "actual": 12,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 30
    }
   },
@@ -1366,7 +1366,10 @@
     "8961562",
     "C.D. CIUDAD LOS ANGELES 'A'"
    ],
-   "pos": null,
+   "pos": [
+    10,
+    5
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas",
    "visitante": [
