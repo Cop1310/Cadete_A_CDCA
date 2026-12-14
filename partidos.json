@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-14 01:47",
+  "generado": "2026-12-14 23:24",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
-  "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(10º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
+  "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(11º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
   "resultados_desde": "2026-12-12",
   "resultados_hasta": "2026-12-13",
   "resultados": "",
@@ -204,7 +204,7 @@
     },
     {
       "sabado": "2026-12-19",
-      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(10º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
+      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(11º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
       "resultados": ""
     },
     {
@@ -1926,21 +1926,36 @@
         },
         {
           "pos": 10,
-          "id": "8961562",
-          "nombre": "Ciudad de los Ángeles A",
-          "nuestro": true,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-          "pj": 10,
+          "id": "877423",
+          "nombre": "Sport Villa de Vallecas A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
+          "pj": 11,
           "g": 4,
           "e": 3,
-          "p": 3,
-          "gf": 23,
-          "gc": 25,
-          "dg": -2,
+          "p": 4,
+          "gf": 28,
+          "gc": 22,
+          "dg": 6,
           "pts": 15
         },
         {
           "pos": 11,
+          "id": "8961562",
+          "nombre": "Ciudad de los Ángeles A",
+          "nuestro": true,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+          "pj": 11,
+          "g": 4,
+          "e": 3,
+          "p": 4,
+          "gf": 24,
+          "gc": 27,
+          "dg": -3,
+          "pts": 15
+        },
+        {
+          "pos": 12,
           "id": "24235806",
           "nombre": "Union Deportiva Arganzuela B",
           "nuestro": false,
@@ -1953,21 +1968,6 @@
           "gc": 20,
           "dg": -4,
           "pts": 15
-        },
-        {
-          "pos": 12,
-          "id": "877423",
-          "nombre": "Sport Villa de Vallecas A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
-          "pj": 10,
-          "g": 3,
-          "e": 3,
-          "p": 4,
-          "gf": 26,
-          "gc": 21,
-          "dg": 5,
-          "pts": 12
         },
         {
           "pos": 13,

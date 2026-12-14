@@ -138,18 +138,33 @@
      "pts": 16
     },
     {
-     "dg": -2,
+     "dg": 6,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
+     "g": 4,
+     "gc": 22,
+     "gf": 28,
+     "id": "877423",
+     "nombre": "Sport Villa de Vallecas A",
+     "nuestro": false,
+     "p": 4,
+     "pj": 11,
+     "pos": 10,
+     "pts": 15
+    },
+    {
+     "dg": -3,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
      "g": 4,
-     "gc": 25,
-     "gf": 23,
+     "gc": 27,
+     "gf": 24,
      "id": "8961562",
      "nombre": "Ciudad de los Ángeles A",
      "nuestro": true,
-     "p": 3,
-     "pj": 10,
-     "pos": 10,
+     "p": 4,
+     "pj": 11,
+     "pos": 11,
      "pts": 15
     },
     {
@@ -164,23 +179,8 @@
      "nuestro": false,
      "p": 4,
      "pj": 11,
-     "pos": 11,
-     "pts": 15
-    },
-    {
-     "dg": 5,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
-     "g": 3,
-     "gc": 21,
-     "gf": 26,
-     "id": "877423",
-     "nombre": "Sport Villa de Vallecas A",
-     "nuestro": false,
-     "p": 4,
-     "pj": 10,
      "pos": 12,
-     "pts": 12
+     "pts": 15
     },
     {
      "dg": -18,
@@ -1360,14 +1360,14 @@
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg",
    "fecha": "2026-12-19",
    "grupo": "Preferente Cadete Grupo 5",
-   "hora": null,
+   "hora": "10:30",
    "jornada": 12,
    "local": [
     "8961562",
     "C.D. CIUDAD LOS ANGELES 'A'"
    ],
    "pos": [
-    10,
+    11,
     5
    ],
    "resultado": null,
