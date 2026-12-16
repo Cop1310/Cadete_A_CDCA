@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 02:04",
+  "generado": "2026-12-16 16:55",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(11º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
@@ -1298,37 +1298,37 @@
           ],
           "goles": [
             {
-              "minuto": 72,
+              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
               "jugador": "GABRIEL GOMEZ MEDINA",
-              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+              "lado": "local",
+              "minuto": 72,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 77,
+              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
               "jugador": "ALEXIS SAN MIGUEL HERRANZ",
-              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+              "lado": "local",
+              "minuto": 77,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 74,
-              "jugador": "GUILLERMO GARCIA LOPEZ",
               "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "jugador": "GUILLERMO GARCIA LOPEZ",
+              "lado": "visitante",
+              "minuto": 74,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 21,
-              "jugador": "YERAI RODRÍGUEZ PEREIRA",
               "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "jugador": "YERAI RODRÍGUEZ PEREIRA",
+              "lado": "visitante",
+              "minuto": 21,
+              "tipo": "amarilla"
             }
           ]
         }
