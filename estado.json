@@ -1335,6 +1335,32 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2026-12-13",
+   "goles": [
+    {
+     "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+     "jugador": "GABRIEL GOMEZ MEDINA",
+     "lado": "local",
+     "minuto": 72,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+     "jugador": "ALEXIS SAN MIGUEL HERRANZ",
+     "lado": "local",
+     "minuto": 77,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "GUILLERMO GARCIA LOPEZ",
+     "lado": "visitante",
+     "minuto": 74,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Cadete Grupo 5",
    "hora": "20:00",
    "jornada": 11,
@@ -1346,7 +1372,19 @@
     11,
     9
    ],
-   "resultado": null,
+   "resultado": [
+    2,
+    1
+   ],
+   "tarjetas": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "YERAI RODRÍGUEZ PEREIRA",
+     "lado": "visitante",
+     "minuto": 21,
+     "tipo": "amarilla"
+    }
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas",
    "visitante": [
     "8961562",

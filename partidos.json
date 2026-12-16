@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-14 23:24",
+  "generado": "2026-12-16 02:04",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(11º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
   "resultados_desde": "2026-12-12",
   "resultados_hasta": "2026-12-13",
-  "resultados": "",
+  "resultados": "━━━━━━━━━━━━━━━━\n📅 *DOMINGO 13/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *20:00h* - Preferente Cadete Grupo 5\n📌 _Jornada 11_\n📍 Campo: IDB. Camino de la Suerte - Antiguo Mar Abierto\n🟢 *_Sport Villa de Vallecas A_* — *2*\n⚽ 72' GABRIEL GOMEZ MEDINA\n⚽ 77' ALEXIS SAN MIGUEL HERRANZ\n🔴 *_Ciudad de los Ángeles A_* — *1*\n⚽ 74' GUILLERMO GARCIA LOPEZ\n🟨 21' YERAI RODRÍGUEZ PEREIRA",
   "sin_partido": [],
   "sin_calendario": [],
   "errores": [],
@@ -200,7 +200,7 @@
     {
       "sabado": "2026-12-12",
       "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 13/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *20:00h* - Preferente Cadete Grupo 5\n📌 _Jornada 11_\n📍 Campo: IDB. Camino de la Suerte - Antiguo Mar Abierto\n⚽ *(11º)* Sport Villa de Vallecas A - *(9º)* *_Ciudad de los Ángeles A_*",
-      "resultados": ""
+      "resultados": "━━━━━━━━━━━━━━━━\n📅 *DOMINGO 13/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *20:00h* - Preferente Cadete Grupo 5\n📌 _Jornada 11_\n📍 Campo: IDB. Camino de la Suerte - Antiguo Mar Abierto\n🟢 *_Sport Villa de Vallecas A_* — *2*\n⚽ 72' GABRIEL GOMEZ MEDINA\n⚽ 77' ALEXIS SAN MIGUEL HERRANZ\n🔴 *_Ciudad de los Ángeles A_* — *1*\n⚽ 74' GUILLERMO GARCIA LOPEZ\n🟨 21' YERAI RODRÍGUEZ PEREIRA"
     },
     {
       "sabado": "2026-12-19",
@@ -1283,7 +1283,56 @@
     },
     {
       "sabado": "2026-12-12",
-      "partidos": []
+      "partidos": [
+        {
+          "fecha": "2026-12-13",
+          "grupo": "Preferente Cadete Grupo 5",
+          "jornada": 11,
+          "local": "Sport Villa de Vallecas A",
+          "visitante": "Ciudad de los Ángeles A",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+          "resultado": [
+            2,
+            1
+          ],
+          "goles": [
+            {
+              "minuto": 72,
+              "jugador": "GABRIEL GOMEZ MEDINA",
+              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 77,
+              "jugador": "ALEXIS SAN MIGUEL HERRANZ",
+              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 74,
+              "jugador": "GUILLERMO GARCIA LOPEZ",
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            }
+          ],
+          "tarjetas": [
+            {
+              "minuto": 21,
+              "jugador": "YERAI RODRÍGUEZ PEREIRA",
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "tipo": "amarilla",
+              "lado": "visitante"
+            }
+          ]
+        }
+      ]
     },
     {
       "sabado": "2026-12-19",
