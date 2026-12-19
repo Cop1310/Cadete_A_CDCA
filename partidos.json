@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-19 11:41",
+  "generado": "2026-12-19 15:53",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(11º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
   "resultados_desde": "2026-12-19",
   "resultados_hasta": "2026-12-20",
-  "resultados": "",
+  "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🟢 *_Ciudad de los Ángeles A_* — *3*\n🔴 *_Fundacion Rayo Vallecano C_* — *1*",
   "sin_partido": [],
   "sin_calendario": [],
   "errores": [],
@@ -212,7 +212,7 @@
     {
       "sabado": "2026-12-19",
       "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(11º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
-      "resultados": ""
+      "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🟢 *_Ciudad de los Ángeles A_* — *3*\n🔴 *_Fundacion Rayo Vallecano C_* — *1*"
     },
     {
       "sabado": "2027-01-16",
@@ -1343,7 +1343,23 @@
     },
     {
       "sabado": "2026-12-19",
-      "partidos": []
+      "partidos": [
+        {
+          "fecha": "2026-12-19",
+          "grupo": "Preferente Cadete Grupo 5",
+          "jornada": 12,
+          "local": "Ciudad de los Ángeles A",
+          "visitante": "Fundacion Rayo Vallecano C",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg",
+          "resultado": [
+            3,
+            1
+          ],
+          "goles": [],
+          "tarjetas": []
+        }
+      ]
     },
     {
       "sabado": "2027-01-16",
@@ -1896,47 +1912,77 @@
           "nombre": "Parque Sureste A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000659_4390_Parque_Sureste2.jpg",
-          "pj": 11,
-          "g": 5,
+          "pj": 12,
+          "g": 6,
           "e": 3,
           "p": 3,
-          "gf": 24,
-          "gc": 21,
-          "dg": 3,
-          "pts": 18
+          "gf": 29,
+          "gc": 23,
+          "dg": 6,
+          "pts": 21
         },
         {
           "pos": 5,
-          "id": "761461",
-          "nombre": "Fundacion Rayo Vallecano C",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
-          "pj": 11,
-          "g": 5,
-          "e": 2,
-          "p": 4,
-          "gf": 27,
-          "gc": 22,
-          "dg": 5,
-          "pts": 17
-        },
-        {
-          "pos": 6,
           "id": "4920195",
           "nombre": "Arganda A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010849385_arganda66px.jpg",
-          "pj": 11,
+          "pj": 12,
           "g": 5,
-          "e": 2,
+          "e": 3,
           "p": 4,
-          "gf": 24,
-          "gc": 19,
+          "gf": 27,
+          "gc": 22,
           "dg": 5,
-          "pts": 17
+          "pts": 18
+        },
+        {
+          "pos": 6,
+          "id": "8961562",
+          "nombre": "Ciudad de los Ángeles A",
+          "nuestro": true,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+          "pj": 12,
+          "g": 5,
+          "e": 3,
+          "p": 4,
+          "gf": 27,
+          "gc": 28,
+          "dg": -1,
+          "pts": 18
         },
         {
           "pos": 7,
+          "id": "761461",
+          "nombre": "Fundacion Rayo Vallecano C",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
+          "pj": 12,
+          "g": 5,
+          "e": 2,
+          "p": 5,
+          "gf": 28,
+          "gc": 25,
+          "dg": 3,
+          "pts": 17
+        },
+        {
+          "pos": 8,
+          "id": "1689",
+          "nombre": "Adepo Palomeras A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
+          "pj": 12,
+          "g": 5,
+          "e": 2,
+          "p": 5,
+          "gf": 24,
+          "gc": 29,
+          "dg": -5,
+          "pts": 17
+        },
+        {
+          "pos": 9,
           "id": "1764",
           "nombre": "E.D.M. San Blas B",
           "nuestro": false,
@@ -1951,7 +1997,7 @@
           "pts": 16
         },
         {
-          "pos": 8,
+          "pos": 10,
           "id": "526134",
           "nombre": "Esc. Mun. Fut. Villarejo A",
           "nuestro": false,
@@ -1966,22 +2012,7 @@
           "pts": 16
         },
         {
-          "pos": 9,
-          "id": "1689",
-          "nombre": "Adepo Palomeras A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
-          "pj": 11,
-          "g": 5,
-          "e": 1,
-          "p": 5,
-          "gf": 22,
-          "gc": 27,
-          "dg": -5,
-          "pts": 16
-        },
-        {
-          "pos": 10,
+          "pos": 11,
           "id": "877423",
           "nombre": "Sport Villa de Vallecas A",
           "nuestro": false,
@@ -1993,21 +2024,6 @@
           "gf": 28,
           "gc": 22,
           "dg": 6,
-          "pts": 15
-        },
-        {
-          "pos": 11,
-          "id": "8961562",
-          "nombre": "Ciudad de los Ángeles A",
-          "nuestro": true,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-          "pj": 11,
-          "g": 4,
-          "e": 3,
-          "p": 4,
-          "gf": 24,
-          "gc": 27,
-          "dg": -3,
           "pts": 15
         },
         {
@@ -2027,36 +2043,51 @@
         },
         {
           "pos": 13,
-          "id": "10652335",
-          "nombre": "Racing de Villaverde B",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
-          "pj": 11,
-          "g": 3,
-          "e": 1,
-          "p": 7,
-          "gf": 14,
-          "gc": 32,
-          "dg": -18,
-          "pts": 10
-        },
-        {
-          "pos": 14,
           "id": "1964",
           "nombre": "Nuevo Baztan A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000039452_Nuevo_Baztan.jpg",
-          "pj": 11,
+          "pj": 12,
           "g": 3,
-          "e": 0,
+          "e": 1,
           "p": 8,
-          "gf": 19,
-          "gc": 31,
+          "gf": 22,
+          "gc": 34,
           "dg": -12,
-          "pts": 9
+          "pts": 10
+        },
+        {
+          "pos": 14,
+          "id": "10652335",
+          "nombre": "Racing de Villaverde B",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
+          "pj": 12,
+          "g": 3,
+          "e": 1,
+          "p": 8,
+          "gf": 16,
+          "gc": 37,
+          "dg": -21,
+          "pts": 10
         },
         {
           "pos": 15,
+          "id": "301080",
+          "nombre": "Union Deportiva la Poveda A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
+          "pj": 12,
+          "g": 2,
+          "e": 2,
+          "p": 8,
+          "gf": 14,
+          "gc": 40,
+          "dg": -26,
+          "pts": 8
+        },
+        {
+          "pos": 16,
           "id": "690",
           "nombre": "Coslada B",
           "nuestro": false,
@@ -2068,21 +2099,6 @@
           "gf": 16,
           "gc": 25,
           "dg": -9,
-          "pts": 7
-        },
-        {
-          "pos": 16,
-          "id": "301080",
-          "nombre": "Union Deportiva la Poveda A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
-          "pj": 11,
-          "g": 2,
-          "e": 1,
-          "p": 8,
-          "gf": 12,
-          "gc": 38,
-          "dg": -26,
           "pts": 7
         }
       ],
