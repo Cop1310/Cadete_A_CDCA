@@ -3,6 +3,21 @@
   "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas": {
    "filas": [
     {
+     "dg": 18,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000098133_escudo-rivas-fc.png",
+     "g": 8,
+     "gc": 15,
+     "gf": 33,
+     "id": "4928637",
+     "nombre": "Rivas Futbol Club C",
+     "nuestro": false,
+     "p": 2,
+     "pj": 12,
+     "pos": 1,
+     "pts": 26
+    },
+    {
      "dg": 25,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
@@ -14,7 +29,7 @@
      "nuestro": false,
      "p": 1,
      "pj": 11,
-     "pos": 1,
+     "pos": 2,
      "pts": 24
     },
     {
@@ -26,21 +41,6 @@
      "gf": 29,
      "id": "2785",
      "nombre": "Udmelidaolimpia - Madrid City Vallecas A",
-     "nuestro": false,
-     "p": 2,
-     "pj": 11,
-     "pos": 2,
-     "pts": 23
-    },
-    {
-     "dg": 15,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000098133_escudo-rivas-fc.png",
-     "g": 7,
-     "gc": 15,
-     "gf": 30,
-     "id": "4928637",
-     "nombre": "Rivas Futbol Club C",
      "nuestro": false,
      "p": 2,
      "pj": 11,
@@ -63,21 +63,6 @@
      "pts": 21
     },
     {
-     "dg": 5,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010849385_arganda66px.jpg",
-     "g": 5,
-     "gc": 22,
-     "gf": 27,
-     "id": "4920195",
-     "nombre": "Arganda A",
-     "nuestro": false,
-     "p": 4,
-     "pj": 12,
-     "pos": 5,
-     "pts": 18
-    },
-    {
      "dg": -1,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
@@ -89,8 +74,38 @@
      "nuestro": true,
      "p": 4,
      "pj": 12,
+     "pos": 5,
+     "pts": 18
+    },
+    {
+     "dg": 5,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010849385_arganda66px.jpg",
+     "g": 5,
+     "gc": 22,
+     "gf": 27,
+     "id": "4920195",
+     "nombre": "Arganda A",
+     "nuestro": false,
+     "p": 4,
+     "pj": 12,
      "pos": 6,
      "pts": 18
+    },
+    {
+     "dg": 4,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
+     "g": 5,
+     "gc": 21,
+     "gf": 25,
+     "id": "1764",
+     "nombre": "E.D.M. San Blas B",
+     "nuestro": false,
+     "p": 5,
+     "pj": 12,
+     "pos": 7,
+     "pts": 17
     },
     {
      "dg": 3,
@@ -104,7 +119,22 @@
      "nuestro": false,
      "p": 5,
      "pj": 12,
-     "pos": 7,
+     "pos": 8,
+     "pts": 17
+    },
+    {
+     "dg": -3,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
+     "g": 5,
+     "gc": 22,
+     "gf": 19,
+     "id": "526134",
+     "nombre": "Esc. Mun. Fut. Villarejo A",
+     "nuestro": false,
+     "p": 5,
+     "pj": 12,
+     "pos": 9,
      "pts": 17
     },
     {
@@ -119,38 +149,8 @@
      "nuestro": false,
      "p": 5,
      "pj": 12,
-     "pos": 8,
-     "pts": 17
-    },
-    {
-     "dg": 4,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
-     "g": 5,
-     "gc": 19,
-     "gf": 23,
-     "id": "1764",
-     "nombre": "E.D.M. San Blas B",
-     "nuestro": false,
-     "p": 5,
-     "pj": 11,
-     "pos": 9,
-     "pts": 16
-    },
-    {
-     "dg": -3,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
-     "g": 5,
-     "gc": 20,
-     "gf": 17,
-     "id": "526134",
-     "nombre": "Esc. Mun. Fut. Villarejo A",
-     "nuestro": false,
-     "p": 5,
-     "pj": 11,
      "pos": 10,
-     "pts": 16
+     "pts": 17
     },
     {
      "dg": 6,
@@ -183,21 +183,6 @@
      "pts": 15
     },
     {
-     "dg": -12,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000039452_Nuevo_Baztan.jpg",
-     "g": 3,
-     "gc": 34,
-     "gf": 22,
-     "id": "1964",
-     "nombre": "Nuevo Baztan A",
-     "nuestro": false,
-     "p": 8,
-     "pj": 12,
-     "pos": 13,
-     "pts": 10
-    },
-    {
      "dg": -21,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
@@ -206,6 +191,21 @@
      "gf": 16,
      "id": "10652335",
      "nombre": "Racing de Villaverde B",
+     "nuestro": false,
+     "p": 8,
+     "pj": 12,
+     "pos": 13,
+     "pts": 10
+    },
+    {
+     "dg": -12,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000039452_Nuevo_Baztan.jpg",
+     "g": 3,
+     "gc": 34,
+     "gf": 22,
+     "id": "1964",
+     "nombre": "Nuevo Baztan A",
      "nuestro": false,
      "p": 8,
      "pj": 12,
@@ -228,22 +228,22 @@
      "pts": 8
     },
     {
-     "dg": -9,
+     "dg": -12,
      "e": 4,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011098262_Logo_Premium_C.D.Coslada___COLOR_2.0.jpg",
      "g": 1,
-     "gc": 25,
+     "gc": 28,
      "gf": 16,
      "id": "690",
      "nombre": "Coslada B",
      "nuestro": false,
-     "p": 6,
-     "pj": 11,
+     "p": 7,
+     "pj": 12,
      "pos": 16,
      "pts": 7
     }
    ],
-   "jornada": 11,
+   "jornada": 12,
    "titulo": "Preferente Cadete Grupo 5"
   }
  },
@@ -1397,6 +1397,40 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg",
    "fecha": "2026-12-19",
+   "goles": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ALONSO GONZALEZ LEDESMA",
+     "lado": "local",
+     "minuto": 35,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "DIEGO CÓRDOBA JIMÉNEZ",
+     "lado": "local",
+     "minuto": 65,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "NICOLAS SANCHEZ DOMINGUEZ",
+     "lado": "local",
+     "minuto": 73,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+     "jugador": "GABRIEL ORDUZ MOYANO",
+     "lado": "visitante",
+     "minuto": 18,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Cadete Grupo 5",
    "hora": "10:30",
    "jornada": 12,
@@ -1411,6 +1445,36 @@
    "resultado": [
     3,
     1
+   ],
+   "tarjetas": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ALVARO MARQUEZ MONTERO",
+     "lado": "local",
+     "minuto": 16,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "DANIEL GUTIÉRREZ PIZARRO",
+     "lado": "local",
+     "minuto": 27,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "GUILLERMO GARCIA LOPEZ",
+     "lado": "local",
+     "minuto": 59,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+     "jugador": "THIAGO VILLA GARCIA",
+     "lado": "visitante",
+     "minuto": 59,
+     "tipo": "amarilla"
+    }
    ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas",
    "visitante": [
