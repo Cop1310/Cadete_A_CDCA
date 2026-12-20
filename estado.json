@@ -3,6 +3,21 @@
   "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas": {
    "filas": [
     {
+     "dg": 28,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
+     "g": 8,
+     "gc": 12,
+     "gf": 40,
+     "id": "2274952",
+     "nombre": "E.D. Moratalaz C",
+     "nuestro": false,
+     "p": 1,
+     "pj": 12,
+     "pos": 1,
+     "pts": 27
+    },
+    {
      "dg": 18,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000098133_escudo-rivas-fc.png",
@@ -14,27 +29,12 @@
      "nuestro": false,
      "p": 2,
      "pj": 12,
-     "pos": 1,
+     "pos": 2,
      "pts": 26
     },
     {
-     "dg": 25,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
-     "g": 7,
-     "gc": 12,
-     "gf": 37,
-     "id": "2274952",
-     "nombre": "E.D. Moratalaz C",
-     "nuestro": false,
-     "p": 1,
-     "pj": 11,
-     "pos": 2,
-     "pts": 24
-    },
-    {
      "dg": 17,
-     "e": 2,
+     "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012219483_navbarApp.png",
      "g": 7,
      "gc": 12,
@@ -43,9 +43,9 @@
      "nombre": "Udmelidaolimpia - Madrid City Vallecas A",
      "nuestro": false,
      "p": 2,
-     "pj": 11,
+     "pj": 12,
      "pos": 3,
-     "pts": 23
+     "pts": 24
     },
     {
      "dg": 6,
@@ -154,7 +154,7 @@
     },
     {
      "dg": 6,
-     "e": 3,
+     "e": 4,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
      "g": 4,
      "gc": 22,
@@ -163,22 +163,22 @@
      "nombre": "Sport Villa de Vallecas A",
      "nuestro": false,
      "p": 4,
-     "pj": 11,
+     "pj": 12,
      "pos": 11,
-     "pts": 15
+     "pts": 16
     },
     {
-     "dg": -4,
+     "dg": -7,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014268810_arganzuela.png",
      "g": 4,
-     "gc": 20,
+     "gc": 23,
      "gf": 16,
      "id": "24235806",
      "nombre": "Union Deportiva Arganzuela B",
      "nuestro": false,
-     "p": 4,
-     "pj": 11,
+     "p": 5,
+     "pj": 12,
      "pos": 12,
      "pts": 15
     },

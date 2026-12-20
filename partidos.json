@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20 16:53",
+  "generado": "2026-12-20 20:16",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(11º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
@@ -1925,6 +1925,21 @@
       "filas": [
         {
           "pos": 1,
+          "id": "2274952",
+          "nombre": "E.D. Moratalaz C",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
+          "pj": 12,
+          "g": 8,
+          "e": 3,
+          "p": 1,
+          "gf": 40,
+          "gc": 12,
+          "dg": 28,
+          "pts": 27
+        },
+        {
+          "pos": 2,
           "id": "4928637",
           "nombre": "Rivas Futbol Club C",
           "nuestro": false,
@@ -1939,34 +1954,19 @@
           "pts": 26
         },
         {
-          "pos": 2,
-          "id": "2274952",
-          "nombre": "E.D. Moratalaz C",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
-          "pj": 11,
-          "g": 7,
-          "e": 3,
-          "p": 1,
-          "gf": 37,
-          "gc": 12,
-          "dg": 25,
-          "pts": 24
-        },
-        {
           "pos": 3,
           "id": "2785",
           "nombre": "Udmelidaolimpia - Madrid City Vallecas A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012219483_navbarApp.png",
-          "pj": 11,
+          "pj": 12,
           "g": 7,
-          "e": 2,
+          "e": 3,
           "p": 2,
           "gf": 29,
           "gc": 12,
           "dg": 17,
-          "pts": 23
+          "pts": 24
         },
         {
           "pos": 4,
@@ -2079,14 +2079,14 @@
           "nombre": "Sport Villa de Vallecas A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
-          "pj": 11,
+          "pj": 12,
           "g": 4,
-          "e": 3,
+          "e": 4,
           "p": 4,
           "gf": 28,
           "gc": 22,
           "dg": 6,
-          "pts": 15
+          "pts": 16
         },
         {
           "pos": 12,
@@ -2094,13 +2094,13 @@
           "nombre": "Union Deportiva Arganzuela B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014268810_arganzuela.png",
-          "pj": 11,
+          "pj": 12,
           "g": 4,
           "e": 3,
-          "p": 4,
+          "p": 5,
           "gf": 16,
-          "gc": 20,
-          "dg": -4,
+          "gc": 23,
+          "dg": -7,
           "pts": 15
         },
         {
