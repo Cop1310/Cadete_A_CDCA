@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21 00:27",
+  "generado": "2026-12-21 02:31",
   "desde": "2026-12-26",
   "hasta": "2026-12-27",
   "texto": "",
@@ -218,7 +218,7 @@
     },
     {
       "sabado": "2027-01-16",
-      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Preferente Cadete Grupo 5\n📌 _Jornada 13_\n📍 Campo: Rivas. Polígono Santa Ana\n⚽ Rivas Futbol Club C - *_Ciudad de los Ángeles A_*",
+      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Preferente Cadete Grupo 5\n📌 _Jornada 13_\n📍 Campo: Rivas. Polígono Santa Ana\n⚽ *(2º)* Rivas Futbol Club C - *(5º)* *_Ciudad de los Ángeles A_*",
       "resultados": ""
     },
     {
@@ -1360,66 +1360,66 @@
           ],
           "goles": [
             {
-              "minuto": 35,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "ALONSO GONZALEZ LEDESMA",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "lado": "local",
+              "minuto": 35,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 65,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "DIEGO CÓRDOBA JIMÉNEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "lado": "local",
+              "minuto": 65,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 73,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "NICOLAS SANCHEZ DOMINGUEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "lado": "local",
+              "minuto": 73,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 18,
-              "jugador": "GABRIEL ORDUZ MOYANO",
               "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+              "jugador": "GABRIEL ORDUZ MOYANO",
+              "lado": "visitante",
+              "minuto": 18,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 16,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "ALVARO MARQUEZ MONTERO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 16,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 27,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "DANIEL GUTIÉRREZ PIZARRO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 27,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 59,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "GUILLERMO GARCIA LOPEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 59,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 59,
-              "jugador": "THIAGO VILLA GARCIA",
               "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "jugador": "THIAGO VILLA GARCIA",
+              "lado": "visitante",
+              "minuto": 59,
+              "tipo": "amarilla"
             }
           ]
         }

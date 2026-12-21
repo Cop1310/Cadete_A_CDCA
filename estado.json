@@ -254,9 +254,9 @@
   "hechas": {},
   "proximas": {
    "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas": {
-    "actual": 12,
+    "actual": 13,
     "cursor": null,
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "total": 30
    }
   },
@@ -1495,7 +1495,10 @@
     "4928637",
     "RIVAS FUTBOL CLUB 'C'"
    ],
-   "pos": null,
+   "pos": [
+    2,
+    5
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas",
    "visitante": [
